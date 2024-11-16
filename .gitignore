@@ -1,0 +1,79 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.cache/
+*.log
+
+# ============================================
+# Environment and IDE
+# ============================================
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# ============================================
+# OS and system files
+# ============================================
+Thumbs.db
+*.swp
+*.tmp
+*.bak
+*.orig
+
+# ============================================
+# Dataset and output files
+# ============================================
+Dataset/CelebrityFacesDataset/
+!Dataset/CelebrityFacesDataset.zip
+Dataset/
+data/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.csv
+*.xlsx
+
+# ============================================
+# Model artifacts and logs
+# ============================================
+*.h5
+*.hdf5
+*.ckpt
+*.tflite
+*.pb
+*.pkl
+*.joblib
+*.npy
+*.npz
+logs/
+checkpoints/
+model/
+artifacts/
+
+# ============================================
+# Colab and cache files
+# ============================================
+drive/
+sample_data/

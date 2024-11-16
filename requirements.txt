@@ -1,0 +1,24 @@
+# Core dependencies
+numpy==1.26.4
+pandas==2.2.2
+
+# Image processing and computer vision
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# Deep learning and model training
+tensorflow==2.17.0
+keras==3.4.1
+
+# Visualization and reporting
+matplotlib==3.9.1
+seaborn==0.13.2
+
+# Progress bars and utilities
+tqdm==4.66.4
+
+# For reproducibility and environment management
+scikit-learn==1.5.2
+
+# Optional (used in notebooks or for Colab)
+# jupyter==1.1.1
